@@ -64,3 +64,6 @@ sysinfo.txt
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
+
+# Claude Code 프로젝트 지침 (로컬 전용)
+CLAUDE.md
